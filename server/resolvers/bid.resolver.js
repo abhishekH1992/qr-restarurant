@@ -10,7 +10,7 @@ const bidResolver = {
                     messages: [
                         {
                             'content': 'Write in funny way to bid and buy for '+menuName+' in single line',
-                            'role': 'assistant',
+                            'role': 'user',
                         }
                     ]
                 };
@@ -35,7 +35,7 @@ const bidResolver = {
                             messages: [
                                 {
                                     'content': 'Write a funny message in single line to accept the offered price for '+menu.name+'. Language - No Offensive. No of Attempt to bid - '+input.attempt+'. Ask to accept the deal.',
-                                    'role': 'assistant',
+                                    'role': 'user',
                                 }
                             ]
                         };
@@ -48,7 +48,7 @@ const bidResolver = {
                                 messages: [
                                     {
                                         'content': 'Write a funny message in single line to reject the offered price for '+menu.name+' and counter offer at NZD '+menu.currentPrice+'. Language - No Offensive. No of Attempt to bid - '+input.attempt+'. Ask to accept the deal.',
-                                        'role': 'assistant',
+                                        'role': 'user',
                                     }
                                 ]
                             };
@@ -61,7 +61,7 @@ const bidResolver = {
                                 messages: [
                                     {
                                         'content': 'Write a funny message in single line to reject the offered price for '+menu.name+'. Language - No Offensive. No of Attempt to bid - '+input.attempt+'. Encourage to offer for more.',
-                                        'role': 'assistant',
+                                        'role': 'user',
                                     }
                                 ]
                             };
